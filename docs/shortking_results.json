@@ -1,6 +1,140 @@
 {
-  "generated_at": "2026-11-28 06:19:38",
+  "generated_at": "2026-12-01 12:13:19",
   "history": [
+    {
+      "date": "2026-12-01",
+      "generated_at": "2026-12-01 12:13:19",
+      "params": {
+        "short_ma": 15,
+        "bias_min_threshold": 5.0,
+        "breakout_lookback_days": 5,
+        "top_n_per_day": 6,
+        "require_dual_buy": true
+      },
+      "market_regime": {
+        "twse": {
+          "is_strong": true,
+          "close": 41119.55,
+          "ma15": 40282.16
+        },
+        "otc": {
+          "is_strong": false,
+          "close": 303.09,
+          "ma15": 303.73
+        }
+      },
+      "count": 6,
+      "results": [
+        {
+          "ticker": "3715.TW",
+          "name": "定穎投控",
+          "close": 168.0,
+          "high": 168.0,
+          "ma15": 137.13,
+          "bias_pct": 22.51,
+          "recent_high": 153.0,
+          "signal_low": 151.0,
+          "as_of": "2026-12-01",
+          "market": "TWSE",
+          "revenue_month": "11510",
+          "industry": "電子零組件業",
+          "revenue_mom_pct": 17.37,
+          "revenue_yoy_pct": 121.47,
+          "same_group_industry": "電子零組件業",
+          "has_block_trade": false
+        },
+        {
+          "ticker": "2313.TW",
+          "name": "華通",
+          "close": 222.5,
+          "high": 222.5,
+          "ma15": 182.33,
+          "bias_pct": 22.03,
+          "recent_high": 202.5,
+          "signal_low": 210.0,
+          "as_of": "2026-12-01",
+          "market": "TWSE",
+          "revenue_month": "11510",
+          "industry": "電子零組件業",
+          "revenue_mom_pct": 1.92,
+          "revenue_yoy_pct": 24.74,
+          "same_group_industry": "電子零組件業",
+          "has_block_trade": true
+        },
+        {
+          "ticker": "4916.TW",
+          "name": "事欣科",
+          "close": 119.5,
+          "high": 120.0,
+          "ma15": 100.07,
+          "bias_pct": 19.41,
+          "recent_high": 109.5,
+          "signal_low": 111.5,
+          "as_of": "2026-12-01",
+          "market": "TWSE",
+          "revenue_month": "11510",
+          "industry": "電腦及週邊設備業",
+          "revenue_mom_pct": 17.62,
+          "revenue_yoy_pct": 112.43,
+          "same_group_industry": null,
+          "has_block_trade": false
+        },
+        {
+          "ticker": "2464.TW",
+          "name": "盟立",
+          "close": 163.0,
+          "high": 163.0,
+          "ma15": 142.37,
+          "bias_pct": 14.49,
+          "recent_high": 148.5,
+          "signal_low": 161.0,
+          "as_of": "2026-12-01",
+          "market": "TWSE",
+          "revenue_month": "11510",
+          "industry": "其他電子業",
+          "revenue_mom_pct": 10.71,
+          "revenue_yoy_pct": 96.0,
+          "same_group_industry": null,
+          "has_block_trade": false
+        },
+        {
+          "ticker": "2344.TW",
+          "name": "華邦電",
+          "close": 125.0,
+          "high": 125.0,
+          "ma15": 109.21,
+          "bias_pct": 14.46,
+          "recent_high": 114.0,
+          "signal_low": 115.0,
+          "as_of": "2026-12-01",
+          "market": "TWSE",
+          "revenue_month": "11510",
+          "industry": "半導體業",
+          "revenue_mom_pct": 3.94,
+          "revenue_yoy_pct": 256.96,
+          "same_group_industry": "半導體業",
+          "has_block_trade": true
+        },
+        {
+          "ticker": "2408.TW",
+          "name": "南亞科",
+          "close": 372.0,
+          "high": 372.0,
+          "ma15": 326.37,
+          "bias_pct": 13.98,
+          "recent_high": 338.5,
+          "signal_low": 355.5,
+          "as_of": "2026-12-01",
+          "market": "TWSE",
+          "revenue_month": "11510",
+          "industry": "半導體業",
+          "revenue_mom_pct": 3.07,
+          "revenue_yoy_pct": 487.73,
+          "same_group_industry": "半導體業",
+          "has_block_trade": true
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "generated_at": "2026-11-28 06:19:38",
@@ -96,31 +230,6 @@
           "is_strong": false,
           "close": 293.23,
           "ma15": 312.82
-        }
-      },
-      "count": 0,
-      "results": []
-    },
-    {
-      "date": "2026-11-24",
-      "generated_at": "2026-11-24 09:17:02",
-      "params": {
-        "short_ma": 15,
-        "bias_min_threshold": 5.0,
-        "breakout_lookback_days": 5,
-        "top_n_per_day": 6,
-        "require_dual_buy": true
-      },
-      "market_regime": {
-        "twse": {
-          "is_strong": false,
-          "close": 36033.29,
-          "ma15": 41575.87
-        },
-        "otc": {
-          "is_strong": false,
-          "close": 270.9,
-          "ma15": 316.3
         }
       },
       "count": 0,
