@@ -1,6 +1,100 @@
 {
-  "generated_at": "2026-12-02 07:12:05",
+  "generated_at": "2026-12-03 11:57:34",
   "history": [
+    {
+      "date": "2026-12-03",
+      "generated_at": "2026-12-03 11:57:34",
+      "params": {
+        "bias_ma": 15,
+        "ref_lookback_days": 40,
+        "ref_bias_threshold": 20.0,
+        "atr_period": 14,
+        "atr_min_threshold": 10.0
+      },
+      "count": 5,
+      "results": [
+        {
+          "ticker": "2466.TW",
+          "name": "冠西電",
+          "close": 418.0,
+          "signal_high": 427.0,
+          "bias_pct": 5.1,
+          "ref_date": "2026-10-13",
+          "ref_close": 237.0,
+          "ref_bias_pct": 59.31,
+          "atr14": 42.04,
+          "as_of": "2026-12-03",
+          "market": "TWSE",
+          "revenue_month": "11510",
+          "revenue_mom_pct": -50.38,
+          "revenue_yoy_pct": 54.17
+        },
+        {
+          "ticker": "8099.TWO",
+          "name": "大世科",
+          "close": 192.5,
+          "signal_high": 202.0,
+          "bias_pct": 17.83,
+          "ref_date": "2026-11-04",
+          "ref_close": 143.5,
+          "ref_bias_pct": 60.29,
+          "atr14": 15.64,
+          "as_of": "2026-12-03",
+          "market": "TPEX",
+          "revenue_month": "11510",
+          "revenue_mom_pct": -16.36,
+          "revenue_yoy_pct": 87.01
+        },
+        {
+          "ticker": "6957.TW",
+          "name": "裕慶-KY",
+          "close": 479.0,
+          "signal_high": 483.0,
+          "bias_pct": 17.92,
+          "ref_date": "2026-10-07",
+          "ref_close": 444.0,
+          "ref_bias_pct": 33.98,
+          "atr14": 32.05,
+          "as_of": "2026-12-03",
+          "market": "TWSE",
+          "revenue_month": "11510",
+          "revenue_mom_pct": -37.16,
+          "revenue_yoy_pct": 1.29
+        },
+        {
+          "ticker": "6925.TWO",
+          "name": "意藍",
+          "close": 142.0,
+          "signal_high": 145.0,
+          "bias_pct": 23.87,
+          "ref_date": "2026-10-21",
+          "ref_close": 112.5,
+          "ref_bias_pct": 39.35,
+          "atr14": 12.16,
+          "as_of": "2026-12-03",
+          "market": "TPEX",
+          "revenue_month": "11510",
+          "revenue_mom_pct": -18.74,
+          "revenue_yoy_pct": -1.62
+        },
+        {
+          "ticker": "7717.TWO",
+          "name": "萊德光電-KY",
+          "close": 700.0,
+          "signal_high": 729.0,
+          "bias_pct": 27.71,
+          "ref_date": "2026-11-18",
+          "ref_close": 570.0,
+          "ref_bias_pct": 34.23,
+          "atr14": 48.84,
+          "as_of": "2026-12-03",
+          "market": "TPEX",
+          "revenue_month": "11510",
+          "revenue_mom_pct": 25.72,
+          "revenue_yoy_pct": 168.82
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "generated_at": "2026-12-02 07:12:05",
@@ -486,100 +580,6 @@
           "revenue_month": "11510",
           "revenue_mom_pct": -6.66,
           "revenue_yoy_pct": 32.21
-        }
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "generated_at": "2026-11-25 19:33:16",
-      "params": {
-        "bias_ma": 15,
-        "ref_lookback_days": 40,
-        "ref_bias_threshold": 20.0,
-        "atr_period": 14,
-        "atr_min_threshold": 10.0
-      },
-      "count": 5,
-      "results": [
-        {
-          "ticker": "8099.TWO",
-          "name": "大世科",
-          "close": 154.0,
-          "signal_high": 154.0,
-          "bias_pct": -1.66,
-          "ref_date": "2026-11-04",
-          "ref_close": 143.5,
-          "ref_bias_pct": 60.29,
-          "atr14": 13.75,
-          "as_of": "2026-11-24",
-          "market": "TPEX",
-          "revenue_month": "11510",
-          "revenue_mom_pct": -16.36,
-          "revenue_yoy_pct": 87.01
-        },
-        {
-          "ticker": "6957.TW",
-          "name": "裕慶-KY",
-          "close": 411.0,
-          "signal_high": 411.0,
-          "bias_pct": -0.1,
-          "ref_date": "2026-09-30",
-          "ref_close": 371.0,
-          "ref_bias_pct": 36.25,
-          "atr14": 32.08,
-          "as_of": "2026-11-24",
-          "market": "TWSE",
-          "revenue_month": "11510",
-          "revenue_mom_pct": -37.16,
-          "revenue_yoy_pct": 1.29
-        },
-        {
-          "ticker": "2466.TW",
-          "name": "冠西電",
-          "close": 383.0,
-          "signal_high": 466.0,
-          "bias_pct": 0.49,
-          "ref_date": "2026-10-13",
-          "ref_close": 237.0,
-          "ref_bias_pct": 59.31,
-          "atr14": 39.42,
-          "as_of": "2026-11-24",
-          "market": "TWSE",
-          "revenue_month": "11510",
-          "revenue_mom_pct": -50.38,
-          "revenue_yoy_pct": 54.17
-        },
-        {
-          "ticker": "7765.TW",
-          "name": "中華資安",
-          "close": 283.0,
-          "signal_high": 297.0,
-          "bias_pct": 8.8,
-          "ref_date": "2026-11-16",
-          "ref_close": 296.0,
-          "ref_bias_pct": 20.54,
-          "atr14": 18.45,
-          "as_of": "2026-11-24",
-          "market": "TWSE",
-          "revenue_month": "11510",
-          "revenue_mom_pct": -6.66,
-          "revenue_yoy_pct": 32.21
-        },
-        {
-          "ticker": "6925.TWO",
-          "name": "意藍",
-          "close": 122.0,
-          "signal_high": 122.0,
-          "bias_pct": 15.73,
-          "ref_date": "2026-10-21",
-          "ref_close": 112.5,
-          "ref_bias_pct": 39.35,
-          "atr14": 11.23,
-          "as_of": "2026-11-24",
-          "market": "TPEX",
-          "revenue_month": "11510",
-          "revenue_mom_pct": -18.74,
-          "revenue_yoy_pct": -1.62
         }
       ]
     }
