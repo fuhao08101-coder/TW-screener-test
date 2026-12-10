@@ -1,6 +1,140 @@
 {
-  "generated_at": "2026-12-08 11:12:40",
+  "generated_at": "2026-12-10 12:31:26",
   "history": [
+    {
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10 12:31:26",
+      "params": {
+        "short_ma": 15,
+        "bias_min_threshold": 5.0,
+        "breakout_lookback_days": 5,
+        "top_n_per_day": 6,
+        "require_dual_buy": true
+      },
+      "market_regime": {
+        "twse": {
+          "is_strong": false,
+          "close": 38633.29,
+          "ma15": 39430.95
+        },
+        "otc": {
+          "is_strong": true,
+          "close": 302.13,
+          "ma15": 296.35
+        }
+      },
+      "count": 6,
+      "results": [
+        {
+          "ticker": "4556.TWO",
+          "name": "旭然",
+          "close": 116.5,
+          "high": 119.5,
+          "ma15": 85.84,
+          "bias_pct": 35.72,
+          "recent_high": 109.0,
+          "signal_low": 113.0,
+          "as_of": "2026-12-10",
+          "market": "TPEX",
+          "revenue_month": "11510",
+          "industry": "其他",
+          "revenue_mom_pct": 18.39,
+          "revenue_yoy_pct": 15.06,
+          "same_group_industry": null,
+          "has_block_trade": null
+        },
+        {
+          "ticker": "7714.TWO",
+          "name": "創泓科技",
+          "close": 191.0,
+          "high": 199.0,
+          "ma15": 149.9,
+          "bias_pct": 27.42,
+          "recent_high": 189.5,
+          "signal_low": 184.0,
+          "as_of": "2026-12-10",
+          "market": "TPEX",
+          "revenue_month": "11510",
+          "industry": "數位雲端",
+          "revenue_mom_pct": -10.34,
+          "revenue_yoy_pct": 16.31,
+          "same_group_industry": null,
+          "has_block_trade": null
+        },
+        {
+          "ticker": "6922.TWO",
+          "name": "宸曜",
+          "close": 225.5,
+          "high": 226.5,
+          "ma15": 193.53,
+          "bias_pct": 16.52,
+          "recent_high": 215.0,
+          "signal_low": 213.0,
+          "as_of": "2026-12-10",
+          "market": "TPEX",
+          "revenue_month": "11510",
+          "industry": "電腦及週邊設備業",
+          "revenue_mom_pct": 6.31,
+          "revenue_yoy_pct": 62.34,
+          "same_group_industry": "電腦及週邊設備業",
+          "has_block_trade": null
+        },
+        {
+          "ticker": "3207.TWO",
+          "name": "耀勝",
+          "close": 33.6,
+          "high": 35.1,
+          "ma15": 28.91,
+          "bias_pct": 16.24,
+          "recent_high": 33.5,
+          "signal_low": 33.25,
+          "as_of": "2026-12-10",
+          "market": "TPEX",
+          "revenue_month": "11510",
+          "industry": "電子零組件業",
+          "revenue_mom_pct": -11.47,
+          "revenue_yoy_pct": -24.21,
+          "same_group_industry": null,
+          "has_block_trade": null
+        },
+        {
+          "ticker": "5392.TWO",
+          "name": "能率",
+          "close": 32.6,
+          "high": 33.15,
+          "ma15": 28.3,
+          "bias_pct": 15.19,
+          "recent_high": 31.75,
+          "signal_low": 30.85,
+          "as_of": "2026-12-10",
+          "market": "TPEX",
+          "revenue_month": "11510",
+          "industry": "光電業",
+          "revenue_mom_pct": 8.38,
+          "revenue_yoy_pct": 9.39,
+          "same_group_industry": null,
+          "has_block_trade": null
+        },
+        {
+          "ticker": "5474.TWO",
+          "name": "聰泰",
+          "close": 136.0,
+          "high": 136.0,
+          "ma15": 118.63,
+          "bias_pct": 14.64,
+          "recent_high": 135.0,
+          "signal_low": 134.5,
+          "as_of": "2026-12-10",
+          "market": "TPEX",
+          "revenue_month": "11510",
+          "industry": "電腦及週邊設備業",
+          "revenue_mom_pct": 3.18,
+          "revenue_yoy_pct": 23.41,
+          "same_group_industry": "電腦及週邊設備業",
+          "has_block_trade": null
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "generated_at": "2026-12-08 11:12:40",
@@ -425,140 +559,6 @@
           "revenue_yoy_pct": 68.75,
           "same_group_industry": null,
           "has_block_trade": false
-        }
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "generated_at": "2026-12-01 12:13:19",
-      "params": {
-        "short_ma": 15,
-        "bias_min_threshold": 5.0,
-        "breakout_lookback_days": 5,
-        "top_n_per_day": 6,
-        "require_dual_buy": true
-      },
-      "market_regime": {
-        "twse": {
-          "is_strong": true,
-          "close": 41119.55,
-          "ma15": 40282.16
-        },
-        "otc": {
-          "is_strong": false,
-          "close": 303.09,
-          "ma15": 303.73
-        }
-      },
-      "count": 6,
-      "results": [
-        {
-          "ticker": "3715.TW",
-          "name": "定穎投控",
-          "close": 168.0,
-          "high": 168.0,
-          "ma15": 137.13,
-          "bias_pct": 22.51,
-          "recent_high": 153.0,
-          "signal_low": 151.0,
-          "as_of": "2026-12-01",
-          "market": "TWSE",
-          "revenue_month": "11510",
-          "industry": "電子零組件業",
-          "revenue_mom_pct": 17.37,
-          "revenue_yoy_pct": 121.47,
-          "same_group_industry": "電子零組件業",
-          "has_block_trade": false
-        },
-        {
-          "ticker": "2313.TW",
-          "name": "華通",
-          "close": 222.5,
-          "high": 222.5,
-          "ma15": 182.33,
-          "bias_pct": 22.03,
-          "recent_high": 202.5,
-          "signal_low": 210.0,
-          "as_of": "2026-12-01",
-          "market": "TWSE",
-          "revenue_month": "11510",
-          "industry": "電子零組件業",
-          "revenue_mom_pct": 1.92,
-          "revenue_yoy_pct": 24.74,
-          "same_group_industry": "電子零組件業",
-          "has_block_trade": true
-        },
-        {
-          "ticker": "4916.TW",
-          "name": "事欣科",
-          "close": 119.5,
-          "high": 120.0,
-          "ma15": 100.07,
-          "bias_pct": 19.41,
-          "recent_high": 109.5,
-          "signal_low": 111.5,
-          "as_of": "2026-12-01",
-          "market": "TWSE",
-          "revenue_month": "11510",
-          "industry": "電腦及週邊設備業",
-          "revenue_mom_pct": 17.62,
-          "revenue_yoy_pct": 112.43,
-          "same_group_industry": null,
-          "has_block_trade": false
-        },
-        {
-          "ticker": "2464.TW",
-          "name": "盟立",
-          "close": 163.0,
-          "high": 163.0,
-          "ma15": 142.37,
-          "bias_pct": 14.49,
-          "recent_high": 148.5,
-          "signal_low": 161.0,
-          "as_of": "2026-12-01",
-          "market": "TWSE",
-          "revenue_month": "11510",
-          "industry": "其他電子業",
-          "revenue_mom_pct": 10.71,
-          "revenue_yoy_pct": 96.0,
-          "same_group_industry": null,
-          "has_block_trade": false
-        },
-        {
-          "ticker": "2344.TW",
-          "name": "華邦電",
-          "close": 125.0,
-          "high": 125.0,
-          "ma15": 109.21,
-          "bias_pct": 14.46,
-          "recent_high": 114.0,
-          "signal_low": 115.0,
-          "as_of": "2026-12-01",
-          "market": "TWSE",
-          "revenue_month": "11510",
-          "industry": "半導體業",
-          "revenue_mom_pct": 3.94,
-          "revenue_yoy_pct": 256.96,
-          "same_group_industry": "半導體業",
-          "has_block_trade": true
-        },
-        {
-          "ticker": "2408.TW",
-          "name": "南亞科",
-          "close": 372.0,
-          "high": 372.0,
-          "ma15": 326.37,
-          "bias_pct": 13.98,
-          "recent_high": 338.5,
-          "signal_low": 355.5,
-          "as_of": "2026-12-01",
-          "market": "TWSE",
-          "revenue_month": "11510",
-          "industry": "半導體業",
-          "revenue_mom_pct": 3.07,
-          "revenue_yoy_pct": 487.73,
-          "same_group_industry": "半導體業",
-          "has_block_trade": true
         }
       ]
     }
