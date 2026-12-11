@@ -1,6 +1,31 @@
 {
-  "generated_at": "2026-12-10 12:31:26",
+  "generated_at": "2026-12-11 14:50:31",
   "history": [
+    {
+      "date": "2026-12-11",
+      "generated_at": "2026-12-11 14:50:31",
+      "params": {
+        "short_ma": 15,
+        "bias_min_threshold": 5.0,
+        "breakout_lookback_days": 5,
+        "top_n_per_day": 6,
+        "require_dual_buy": true
+      },
+      "market_regime": {
+        "twse": {
+          "is_strong": false,
+          "close": 38880.12,
+          "ma15": 39461.17
+        },
+        "otc": {
+          "is_strong": false,
+          "close": 290.7,
+          "ma15": 299.84
+        }
+      },
+      "count": 0,
+      "results": []
+    },
     {
       "date": "2026-12-10",
       "generated_at": "2026-12-10 12:31:26",
@@ -425,140 +450,6 @@
           "revenue_yoy_pct": 75.8,
           "same_group_industry": "數位雲端",
           "has_block_trade": null
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "generated_at": "2026-12-02 20:03:06",
-      "params": {
-        "short_ma": 15,
-        "bias_min_threshold": 5.0,
-        "breakout_lookback_days": 5,
-        "top_n_per_day": 6,
-        "require_dual_buy": true
-      },
-      "market_regime": {
-        "twse": {
-          "is_strong": true,
-          "close": 41540.04,
-          "ma15": 40204.04
-        },
-        "otc": {
-          "is_strong": true,
-          "close": 310.92,
-          "ma15": 300.48
-        }
-      },
-      "count": 6,
-      "results": [
-        {
-          "ticker": "6870.TWO",
-          "name": "騰雲",
-          "close": 606.0,
-          "high": 606.0,
-          "ma15": 460.43,
-          "bias_pct": 31.62,
-          "recent_high": 555.0,
-          "signal_low": 571.0,
-          "as_of": "2026-12-02",
-          "market": "TPEX",
-          "revenue_month": "11510",
-          "industry": "數位雲端",
-          "revenue_mom_pct": -6.19,
-          "revenue_yoy_pct": 35.64,
-          "same_group_industry": null,
-          "has_block_trade": null
-        },
-        {
-          "ticker": "7717.TWO",
-          "name": "萊德光電-KY",
-          "close": 688.0,
-          "high": 739.0,
-          "ma15": 531.1,
-          "bias_pct": 29.54,
-          "recent_high": 672.0,
-          "signal_low": 681.0,
-          "as_of": "2026-12-02",
-          "market": "TPEX",
-          "revenue_month": "11510",
-          "industry": "通信網路業",
-          "revenue_mom_pct": 25.72,
-          "revenue_yoy_pct": 168.82,
-          "same_group_industry": null,
-          "has_block_trade": null
-        },
-        {
-          "ticker": "5457.TWO",
-          "name": "宣德",
-          "close": 32.7,
-          "high": 32.7,
-          "ma15": 25.58,
-          "bias_pct": 27.82,
-          "recent_high": 32.6,
-          "signal_low": 28.2,
-          "as_of": "2026-12-02",
-          "market": "TPEX",
-          "revenue_month": "11510",
-          "industry": "電子零組件業",
-          "revenue_mom_pct": 10.17,
-          "revenue_yoy_pct": -12.63,
-          "same_group_industry": "電子零組件業",
-          "has_block_trade": null
-        },
-        {
-          "ticker": "2367.TW",
-          "name": "燿華",
-          "close": 45.35,
-          "high": 45.35,
-          "ma15": 35.87,
-          "bias_pct": 26.44,
-          "recent_high": 41.25,
-          "signal_low": 42.3,
-          "as_of": "2026-12-02",
-          "market": "TWSE",
-          "revenue_month": "11510",
-          "industry": "電子零組件業",
-          "revenue_mom_pct": 12.71,
-          "revenue_yoy_pct": 21.34,
-          "same_group_industry": "電子零組件業",
-          "has_block_trade": false
-        },
-        {
-          "ticker": "2313.TW",
-          "name": "華通",
-          "close": 226.0,
-          "high": 240.5,
-          "ma15": 184.57,
-          "bias_pct": 22.45,
-          "recent_high": 222.5,
-          "signal_low": 220.5,
-          "as_of": "2026-12-02",
-          "market": "TWSE",
-          "revenue_month": "11510",
-          "industry": "電子零組件業",
-          "revenue_mom_pct": 1.92,
-          "revenue_yoy_pct": 24.74,
-          "same_group_industry": "電子零組件業",
-          "has_block_trade": true
-        },
-        {
-          "ticker": "4576.TW",
-          "name": "大銀微系統",
-          "close": 223.0,
-          "high": 231.0,
-          "ma15": 183.07,
-          "bias_pct": 21.81,
-          "recent_high": 210.0,
-          "signal_low": 216.0,
-          "as_of": "2026-12-02",
-          "market": "TWSE",
-          "revenue_month": "11510",
-          "industry": "電機機械",
-          "revenue_mom_pct": -3.96,
-          "revenue_yoy_pct": 68.75,
-          "same_group_industry": null,
-          "has_block_trade": false
         }
       ]
     }
