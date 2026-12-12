@@ -1,6 +1,31 @@
 {
-  "generated_at": "2026-12-11 14:50:31",
+  "generated_at": "2026-12-12 14:46:59",
   "history": [
+    {
+      "date": "2026-12-12",
+      "generated_at": "2026-12-12 14:46:59",
+      "params": {
+        "short_ma": 15,
+        "bias_min_threshold": 5.0,
+        "breakout_lookback_days": 5,
+        "top_n_per_day": 6,
+        "require_dual_buy": true
+      },
+      "market_regime": {
+        "twse": {
+          "is_strong": false,
+          "close": 36814.39,
+          "ma15": 39513.24
+        },
+        "otc": {
+          "is_strong": false,
+          "close": 290.7,
+          "ma15": 299.84
+        }
+      },
+      "count": 0,
+      "results": []
+    },
     {
       "date": "2026-12-11",
       "generated_at": "2026-12-11 14:50:31",
@@ -318,140 +343,6 @@
       },
       "count": 0,
       "results": []
-    },
-    {
-      "date": "2026-12-04",
-      "generated_at": "2026-12-04 13:30:04",
-      "params": {
-        "short_ma": 15,
-        "bias_min_threshold": 5.0,
-        "breakout_lookback_days": 5,
-        "top_n_per_day": 6,
-        "require_dual_buy": true
-      },
-      "market_regime": {
-        "twse": {
-          "is_strong": true,
-          "close": 42043.09,
-          "ma15": 39933.78
-        },
-        "otc": {
-          "is_strong": true,
-          "close": 324.92,
-          "ma15": 299.76
-        }
-      },
-      "count": 6,
-      "results": [
-        {
-          "ticker": "6690.TWO",
-          "name": "安碁資訊",
-          "close": 280.5,
-          "high": 280.5,
-          "ma15": 211.5,
-          "bias_pct": 32.62,
-          "recent_high": 255.0,
-          "signal_low": 280.5,
-          "as_of": "2026-12-04",
-          "market": "TPEX",
-          "revenue_month": "11510",
-          "industry": "數位雲端",
-          "revenue_mom_pct": -15.57,
-          "revenue_yoy_pct": 8.46,
-          "same_group_industry": "數位雲端",
-          "has_block_trade": null
-        },
-        {
-          "ticker": "6213.TW",
-          "name": "聯茂",
-          "close": 594.0,
-          "high": 623.0,
-          "ma15": 450.67,
-          "bias_pct": 31.8,
-          "recent_high": 567.0,
-          "signal_low": 590.0,
-          "as_of": "2026-12-04",
-          "market": "TWSE",
-          "revenue_month": "11510",
-          "industry": "電子零組件業",
-          "revenue_mom_pct": 3.63,
-          "revenue_yoy_pct": 119.53,
-          "same_group_industry": null,
-          "has_block_trade": true
-        },
-        {
-          "ticker": "7714.TWO",
-          "name": "創泓科技",
-          "close": 173.0,
-          "high": 173.0,
-          "ma15": 138.5,
-          "bias_pct": 24.91,
-          "recent_high": 157.5,
-          "signal_low": 169.0,
-          "as_of": "2026-12-04",
-          "market": "TPEX",
-          "revenue_month": "11510",
-          "industry": "數位雲端",
-          "revenue_mom_pct": -10.34,
-          "revenue_yoy_pct": 16.31,
-          "same_group_industry": "數位雲端",
-          "has_block_trade": null
-        },
-        {
-          "ticker": "8234.TWO",
-          "name": "新漢",
-          "close": 58.6,
-          "high": 58.6,
-          "ma15": 46.98,
-          "bias_pct": 24.73,
-          "recent_high": 53.4,
-          "signal_low": 53.6,
-          "as_of": "2026-12-04",
-          "market": "TPEX",
-          "revenue_month": "11510",
-          "industry": "電腦及週邊設備業",
-          "revenue_mom_pct": -10.78,
-          "revenue_yoy_pct": 32.09,
-          "same_group_industry": null,
-          "has_block_trade": null
-        },
-        {
-          "ticker": "3029.TW",
-          "name": "零壹",
-          "close": 151.5,
-          "high": 151.5,
-          "ma15": 121.83,
-          "bias_pct": 24.35,
-          "recent_high": 140.0,
-          "signal_low": 146.0,
-          "as_of": "2026-12-04",
-          "market": "TWSE",
-          "revenue_month": "11510",
-          "industry": "資訊服務業",
-          "revenue_mom_pct": 41.36,
-          "revenue_yoy_pct": 91.13,
-          "same_group_industry": null,
-          "has_block_trade": false
-        },
-        {
-          "ticker": "6811.TWO",
-          "name": "宏碁資訊",
-          "close": 284.0,
-          "high": 284.0,
-          "ma15": 228.67,
-          "bias_pct": 24.2,
-          "recent_high": 258.5,
-          "signal_low": 275.0,
-          "as_of": "2026-12-04",
-          "market": "TPEX",
-          "revenue_month": "11510",
-          "industry": "數位雲端",
-          "revenue_mom_pct": -21.85,
-          "revenue_yoy_pct": 75.8,
-          "same_group_industry": "數位雲端",
-          "has_block_trade": null
-        }
-      ]
     }
   ]
 }
