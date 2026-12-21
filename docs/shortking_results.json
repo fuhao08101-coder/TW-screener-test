@@ -1,6 +1,140 @@
 {
-  "generated_at": "2026-12-19 02:22:47",
+  "generated_at": "2026-12-22 05:50:42",
   "history": [
+    {
+      "date": "2026-12-22",
+      "generated_at": "2026-12-22 05:50:42",
+      "params": {
+        "short_ma": 15,
+        "bias_min_threshold": 5.0,
+        "breakout_lookback_days": 5,
+        "top_n_per_day": 6,
+        "require_dual_buy": true
+      },
+      "market_regime": {
+        "twse": {
+          "is_strong": false,
+          "close": 38437.38,
+          "ma15": 39054.03
+        },
+        "otc": {
+          "is_strong": true,
+          "close": 304.8,
+          "ma15": 303.07
+        }
+      },
+      "count": 6,
+      "results": [
+        {
+          "ticker": "8234.TWO",
+          "name": "新漢",
+          "close": 82.8,
+          "high": 82.9,
+          "ma15": 63.52,
+          "bias_pct": 30.35,
+          "recent_high": 78.4,
+          "signal_low": 76.7,
+          "as_of": "2026-12-21",
+          "market": "TPEX",
+          "revenue_month": "11511",
+          "industry": "電腦及週邊設備業",
+          "revenue_mom_pct": 14.9,
+          "revenue_yoy_pct": 95.47,
+          "same_group_industry": "電腦及週邊設備業",
+          "has_block_trade": null
+        },
+        {
+          "ticker": "8050.TWO",
+          "name": "廣積",
+          "close": 69.6,
+          "high": 71.3,
+          "ma15": 55.7,
+          "bias_pct": 24.96,
+          "recent_high": 65.0,
+          "signal_low": 65.0,
+          "as_of": "2026-12-21",
+          "market": "TPEX",
+          "revenue_month": "11511",
+          "industry": "電腦及週邊設備業",
+          "revenue_mom_pct": -4.1,
+          "revenue_yoy_pct": 235.28,
+          "same_group_industry": "電腦及週邊設備業",
+          "has_block_trade": null
+        },
+        {
+          "ticker": "7714.TWO",
+          "name": "創泓科技",
+          "close": 235.0,
+          "high": 235.0,
+          "ma15": 189.53,
+          "bias_pct": 23.99,
+          "recent_high": 231.5,
+          "signal_low": 217.0,
+          "as_of": "2026-12-21",
+          "market": "TPEX",
+          "revenue_month": "11511",
+          "industry": "數位雲端",
+          "revenue_mom_pct": 20.42,
+          "revenue_yoy_pct": 64.31,
+          "same_group_industry": null,
+          "has_block_trade": null
+        },
+        {
+          "ticker": "3558.TWO",
+          "name": "神準",
+          "close": 119.0,
+          "high": 119.0,
+          "ma15": 97.51,
+          "bias_pct": 22.04,
+          "recent_high": 108.5,
+          "signal_low": 110.0,
+          "as_of": "2026-12-21",
+          "market": "TPEX",
+          "revenue_month": "11511",
+          "industry": "通信網路業",
+          "revenue_mom_pct": -12.42,
+          "revenue_yoy_pct": 47.92,
+          "same_group_industry": "通信網路業",
+          "has_block_trade": null
+        },
+        {
+          "ticker": "6263.TWO",
+          "name": "普萊德",
+          "close": 198.5,
+          "high": 198.5,
+          "ma15": 164.23,
+          "bias_pct": 20.86,
+          "recent_high": 185.5,
+          "signal_low": 181.0,
+          "as_of": "2026-12-21",
+          "market": "TPEX",
+          "revenue_month": "11511",
+          "industry": "通信網路業",
+          "revenue_mom_pct": -1.58,
+          "revenue_yoy_pct": 28.84,
+          "same_group_industry": "通信網路業",
+          "has_block_trade": null
+        },
+        {
+          "ticker": "5474.TWO",
+          "name": "聰泰",
+          "close": 154.5,
+          "high": 160.5,
+          "ma15": 130.57,
+          "bias_pct": 18.33,
+          "recent_high": 150.5,
+          "signal_low": 150.0,
+          "as_of": "2026-12-21",
+          "market": "TPEX",
+          "revenue_month": "11511",
+          "industry": "電腦及週邊設備業",
+          "revenue_mom_pct": 59.26,
+          "revenue_yoy_pct": 115.38,
+          "same_group_industry": "電腦及週邊設備業",
+          "has_block_trade": null
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "generated_at": "2026-12-19 02:22:47",
@@ -96,31 +230,6 @@
           "is_strong": false,
           "close": 290.92,
           "ma15": 301.08
-        }
-      },
-      "count": 0,
-      "results": []
-    },
-    {
-      "date": "2026-12-15",
-      "generated_at": "2026-12-15 19:18:22",
-      "params": {
-        "short_ma": 15,
-        "bias_min_threshold": 5.0,
-        "breakout_lookback_days": 5,
-        "top_n_per_day": 6,
-        "require_dual_buy": true
-      },
-      "market_regime": {
-        "twse": {
-          "is_strong": false,
-          "close": 37028.17,
-          "ma15": 39527.66
-        },
-        "otc": {
-          "is_strong": false,
-          "close": 280.77,
-          "ma15": 300.08
         }
       },
       "count": 0,
