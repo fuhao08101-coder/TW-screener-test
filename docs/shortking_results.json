@@ -1,6 +1,50 @@
 {
-  "generated_at": "2026-12-22 05:50:42",
+  "generated_at": "2026-12-23 04:02:41",
   "history": [
+    {
+      "date": "2026-12-23",
+      "generated_at": "2026-12-23 04:02:41",
+      "params": {
+        "short_ma": 15,
+        "bias_min_threshold": 5.0,
+        "breakout_lookback_days": 5,
+        "top_n_per_day": 6,
+        "require_dual_buy": true
+      },
+      "market_regime": {
+        "twse": {
+          "is_strong": true,
+          "close": 39520.69,
+          "ma15": 38947.44
+        },
+        "otc": {
+          "is_strong": true,
+          "close": 304.01,
+          "ma15": 302.17
+        }
+      },
+      "count": 1,
+      "results": [
+        {
+          "ticker": "6907.TWO",
+          "name": "雅特力-KY",
+          "close": 128.5,
+          "high": 128.5,
+          "ma15": 104.99,
+          "bias_pct": 22.39,
+          "recent_high": 124.5,
+          "signal_low": 111.0,
+          "as_of": "2026-12-22",
+          "market": "TPEX",
+          "revenue_month": "11511",
+          "industry": "半導體業",
+          "revenue_mom_pct": 6.62,
+          "revenue_yoy_pct": 85.03,
+          "same_group_industry": null,
+          "has_block_trade": null
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "generated_at": "2026-12-22 05:50:42",
@@ -200,31 +244,6 @@
           "is_strong": false,
           "close": 36102.06,
           "ma15": 39259.64
-        },
-        "otc": {
-          "is_strong": false,
-          "close": 290.92,
-          "ma15": 301.08
-        }
-      },
-      "count": 0,
-      "results": []
-    },
-    {
-      "date": "2026-12-16",
-      "generated_at": "2026-12-16 14:54:08",
-      "params": {
-        "short_ma": 15,
-        "bias_min_threshold": 5.0,
-        "breakout_lookback_days": 5,
-        "top_n_per_day": 6,
-        "require_dual_buy": true
-      },
-      "market_regime": {
-        "twse": {
-          "is_strong": false,
-          "close": 37028.17,
-          "ma15": 39527.66
         },
         "otc": {
           "is_strong": false,
