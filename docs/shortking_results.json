@@ -1,6 +1,50 @@
 {
-  "generated_at": "2026-12-30 04:59:51",
+  "generated_at": "2026-12-31 04:28:01",
   "history": [
+    {
+      "date": "2026-12-31",
+      "generated_at": "2026-12-31 04:28:01",
+      "params": {
+        "short_ma": 15,
+        "bias_min_threshold": 5.0,
+        "breakout_lookback_days": 5,
+        "top_n_per_day": 6,
+        "require_dual_buy": true
+      },
+      "market_regime": {
+        "twse": {
+          "is_strong": true,
+          "close": 38774.44,
+          "ma15": 38010.01
+        },
+        "otc": {
+          "is_strong": true,
+          "close": 299.96,
+          "ma15": 296.27
+        }
+      },
+      "count": 1,
+      "results": [
+        {
+          "ticker": "6907.TWO",
+          "name": "雅特力-KY",
+          "close": 157.5,
+          "high": 162.5,
+          "ma15": 117.59,
+          "bias_pct": 33.94,
+          "recent_high": 156.0,
+          "signal_low": 150.5,
+          "as_of": "2026-12-30",
+          "market": "TPEX",
+          "revenue_month": "11511",
+          "industry": "半導體業",
+          "revenue_mom_pct": 6.62,
+          "revenue_yoy_pct": 85.03,
+          "same_group_industry": null,
+          "has_block_trade": null
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "generated_at": "2026-12-30 04:59:51",
@@ -115,31 +159,6 @@
           "is_strong": false,
           "close": 290.22,
           "ma15": 298.46
-        }
-      },
-      "count": 0,
-      "results": []
-    },
-    {
-      "date": "2026-12-24",
-      "generated_at": "2026-12-24 03:45:12",
-      "params": {
-        "short_ma": 15,
-        "bias_min_threshold": 5.0,
-        "breakout_lookback_days": 5,
-        "top_n_per_day": 6,
-        "require_dual_buy": true
-      },
-      "market_regime": {
-        "twse": {
-          "is_strong": true,
-          "close": 39520.69,
-          "ma15": 38947.44
-        },
-        "otc": {
-          "is_strong": false,
-          "close": 289.94,
-          "ma15": 300.78
         }
       },
       "count": 0,
