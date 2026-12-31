@@ -1,6 +1,31 @@
 {
-  "generated_at": "2026-12-31 04:28:01",
+  "generated_at": "2027-01-01 04:44:08",
   "history": [
+    {
+      "date": "2027-01-01",
+      "generated_at": "2027-01-01 04:44:08",
+      "params": {
+        "short_ma": 15,
+        "bias_min_threshold": 5.0,
+        "breakout_lookback_days": 5,
+        "top_n_per_day": 6,
+        "require_dual_buy": true
+      },
+      "market_regime": {
+        "twse": {
+          "is_strong": true,
+          "close": 39075.91,
+          "ma15": 38016.61
+        },
+        "otc": {
+          "is_strong": true,
+          "close": 302.22,
+          "ma15": 296.28
+        }
+      },
+      "count": 0,
+      "results": []
+    },
     {
       "date": "2026-12-31",
       "generated_at": "2026-12-31 04:28:01",
@@ -129,31 +154,6 @@
           "is_strong": false,
           "close": 38040.02,
           "ma15": 38223.67
-        },
-        "otc": {
-          "is_strong": false,
-          "close": 290.22,
-          "ma15": 298.46
-        }
-      },
-      "count": 0,
-      "results": []
-    },
-    {
-      "date": "2026-12-25",
-      "generated_at": "2026-12-25 03:42:06",
-      "params": {
-        "short_ma": 15,
-        "bias_min_threshold": 5.0,
-        "breakout_lookback_days": 5,
-        "top_n_per_day": 6,
-        "require_dual_buy": true
-      },
-      "market_regime": {
-        "twse": {
-          "is_strong": false,
-          "close": 37271.13,
-          "ma15": 38490.54
         },
         "otc": {
           "is_strong": false,
