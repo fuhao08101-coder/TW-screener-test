@@ -1,6 +1,140 @@
 {
-  "generated_at": "2027-01-01 04:44:08",
+  "generated_at": "2027-01-02 05:02:32",
   "history": [
+    {
+      "date": "2027-01-02",
+      "generated_at": "2027-01-02 05:02:32",
+      "params": {
+        "short_ma": 15,
+        "bias_min_threshold": 5.0,
+        "breakout_lookback_days": 5,
+        "top_n_per_day": 6,
+        "require_dual_buy": true
+      },
+      "market_regime": {
+        "twse": {
+          "is_strong": true,
+          "close": 38835.27,
+          "ma15": 38030.08
+        },
+        "otc": {
+          "is_strong": true,
+          "close": 302.22,
+          "ma15": 296.28
+        }
+      },
+      "count": 6,
+      "results": [
+        {
+          "ticker": "5388.TW",
+          "name": "中磊",
+          "close": 120.0,
+          "high": 121.0,
+          "ma15": 90.67,
+          "bias_pct": 32.34,
+          "recent_high": 115.0,
+          "signal_low": 110.5,
+          "as_of": "2026-12-31",
+          "market": "TWSE",
+          "revenue_month": "11511",
+          "industry": "通信網路業",
+          "revenue_mom_pct": 0.3,
+          "revenue_yoy_pct": 55.0,
+          "same_group_industry": "通信網路業",
+          "has_block_trade": false
+        },
+        {
+          "ticker": "5489.TWO",
+          "name": "彩富",
+          "close": 58.4,
+          "high": 58.9,
+          "ma15": 44.9,
+          "bias_pct": 30.06,
+          "recent_high": 53.6,
+          "signal_low": 52.8,
+          "as_of": "2026-12-31",
+          "market": "TPEX",
+          "revenue_month": "11511",
+          "industry": "其他電子業",
+          "revenue_mom_pct": -3.59,
+          "revenue_yoy_pct": 32.25,
+          "same_group_industry": null,
+          "has_block_trade": null
+        },
+        {
+          "ticker": "1536.TW",
+          "name": "和大",
+          "close": 51.3,
+          "high": 51.3,
+          "ma15": 40.0,
+          "bias_pct": 28.24,
+          "recent_high": 48.55,
+          "signal_low": 45.4,
+          "as_of": "2026-12-31",
+          "market": "TWSE",
+          "revenue_month": "11511",
+          "industry": "汽車工業",
+          "revenue_mom_pct": -4.81,
+          "revenue_yoy_pct": 9.19,
+          "same_group_industry": null,
+          "has_block_trade": false
+        },
+        {
+          "ticker": "6588.TWO",
+          "name": "東典光電",
+          "close": 105.5,
+          "high": 107.5,
+          "ma15": 82.41,
+          "bias_pct": 28.01,
+          "recent_high": 104.5,
+          "signal_low": 101.5,
+          "as_of": "2026-12-31",
+          "market": "TPEX",
+          "revenue_month": "11511",
+          "industry": "通信網路業",
+          "revenue_mom_pct": 29.69,
+          "revenue_yoy_pct": 79.41,
+          "same_group_industry": "通信網路業",
+          "has_block_trade": null
+        },
+        {
+          "ticker": "4540.TW",
+          "name": "全球傳動",
+          "close": 81.1,
+          "high": 81.1,
+          "ma15": 63.52,
+          "bias_pct": 27.68,
+          "recent_high": 78.5,
+          "signal_low": 72.6,
+          "as_of": "2026-12-31",
+          "market": "TWSE",
+          "revenue_month": "11511",
+          "industry": "電機機械",
+          "revenue_mom_pct": -1.18,
+          "revenue_yoy_pct": 18.38,
+          "same_group_industry": null,
+          "has_block_trade": false
+        },
+        {
+          "ticker": "3596.TW",
+          "name": "智易",
+          "close": 226.0,
+          "high": 226.0,
+          "ma15": 177.33,
+          "bias_pct": 27.44,
+          "recent_high": 220.0,
+          "signal_low": 201.0,
+          "as_of": "2026-12-31",
+          "market": "TWSE",
+          "revenue_month": "11511",
+          "industry": "通信網路業",
+          "revenue_mom_pct": -4.29,
+          "revenue_yoy_pct": 8.66,
+          "same_group_industry": "通信網路業",
+          "has_block_trade": false
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "generated_at": "2027-01-01 04:44:08",
@@ -134,31 +268,6 @@
           "is_strong": false,
           "close": 288.87,
           "ma15": 296.53
-        }
-      },
-      "count": 0,
-      "results": []
-    },
-    {
-      "date": "2026-12-26",
-      "generated_at": "2026-12-26 03:29:11",
-      "params": {
-        "short_ma": 15,
-        "bias_min_threshold": 5.0,
-        "breakout_lookback_days": 5,
-        "top_n_per_day": 6,
-        "require_dual_buy": true
-      },
-      "market_regime": {
-        "twse": {
-          "is_strong": false,
-          "close": 38040.02,
-          "ma15": 38223.67
-        },
-        "otc": {
-          "is_strong": false,
-          "close": 290.22,
-          "ma15": 298.46
         }
       },
       "count": 0,
